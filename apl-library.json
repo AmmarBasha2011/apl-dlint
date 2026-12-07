@@ -1,0 +1,20 @@
+{
+  "name": "dlint",
+  "package": "dlint",
+  "version": "1.0.0",
+  "title": "مكتبة dlint — مكتبة dlint للغة APL للغة APL",
+  "description": "مكتبة dlint للغة APL. كلمات عربية للغة APL تلف حزمة dlint.",
+  "entry": "dlint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dlint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dlint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dlint"
+}
