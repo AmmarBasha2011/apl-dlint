@@ -3,7 +3,7 @@
  "package": "dlint",
  "version": "1.0.0",
  "title": "مكتبة dlint للغة APL",
- "description": "مكتبة dlint للغة APL. كلمات عربية للغة APL تلف حزمة dlint.",
+ "description": "فحص أسلوب كود بايثون بأسماء عربية: فحص الاستدعاءات والدوال الفارغة.",
  "entry": "dlint_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
